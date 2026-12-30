@@ -1,0 +1,44 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "轻签 LiteSign",
+  "version": "1.2.0",
+  "identifier": "com.qunxiang.litesign",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1423",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "轻签 LiteSign",
+        "width": 960,
+        "height": 640,
+        "minHeight": 640,
+        "center": true,
+        "resizable": false,
+        "decorations": false,
+        "dragDropEnabled": true,
+        "backgroundColor": "#FFFFFFFF"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self' data:; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": false,
+    "targets": [],
+    "category": "Utility",
+    "shortDescription": "本地 PDF 工具集",
+    "publisher": "群像设计工作室",
+    "copyright": "© 群像设计工作室",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ]
+  }
+}

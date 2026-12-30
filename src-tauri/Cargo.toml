@@ -1,0 +1,68 @@
+[package]
+name = "litesign"
+version = "1.2.0"
+description = "轻签 LiteSign — 本地 PDF 工具集"
+authors = ["群像设计工作室"]
+edition = "2021"
+
+[lib]
+name = "litesign_lib"
+# 仅 rlib：本项目是桌面 Tauri 应用，未配置 Android/iOS 目标（tauri.conf.json 无 bundle 移动配置），
+# staticlib / cdylib 只对移动端有用，保留会额外产出无用的中间产物。
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+# 同 [dependencies] 里的 indexmap：schemars 0.8.22 经 tauri-build 进入「构建依赖」上下文编译，
+# 而 cargo 按依赖种类分别合并特性，normal 上下文开的 std 不会传到 build 上下文。
+# 这里在 build 上下文也显式开 std，才能与 schemars 用的 indexmap 合并，修复 E0107。
+indexmap = { version = "1.8", features = ["std"] }
+
+[dependencies]
+# custom-protocol 必须启用：tauri 靠它区分生产/开发模式。
+tauri = { version = "2", features = ["custom-protocol", "image-png"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+lopdf = "0.34"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp"] }
+# 证书生成（rcgen 自签名 X.509）；time 用于计算证书有效期；flate2 用于可调控压缩级别
+rcgen = "0.13"
+time = "0.3"
+flate2 = "1"
+# 数字签名：RSA 签名（PKCS#1 v1.5 + SHA-256，PDF 签名标准做法）与 X.509 证书解析
+# - rsa 用默认特性（含 pem）：提供 pkcs8 重导出，支持 from_pkcs8_der / from_public_key_der
+# - sha2 启用 oid：提供 Sha256: AssociatedOid，供 Pkcs1v15Sign::new::<Sha256>() 使用
+rsa = "0.9"
+sha2 = { version = "0.10", features = ["oid"] }
+x509-cert = "0.2"
+hex = "0.4"
+# 强制 indexmap 启用 std 特性：schemars 0.8.22 的 `preserve_order` 特性会拉入 indexmap，
+# 但只开 `serde-1` 没开 `std`，导致 `IndexMap<K, V>` 默认类型参数 RandomState 不可用而编译失败
+# （error[E0107]: struct takes 3 generic arguments but 2 were supplied）。
+# 这是 schemars 0.8.22 的上游缺陷；显式开启 std 让特性联合后 indexmap 带 std 即可绕过。
+# version 与 serde_with(>=1.8)、schemars(>=1.2) 的约束均兼容。
+indexmap = { version = "1.8", features = ["std"] }
+# PKCS#12 / PFX 证书容器：将证书与私钥打包为受密码保护的 .pfx（纯 Rust，p12-keystore）
+p12-keystore = "0.3"
+# RSA 2048 密钥生成（OsRng）：rcgen 的 ring 后端不支持生成 RSA 密钥（仅 aws_lc_rs 特性提供），
+# 证书生成改为 rsa crate 生成 PKCS#8 私钥后交给 rcgen 载入自签名；rand 为 rsa 提供随机源
+rand = "0.8"
+
+# ===== 发布体积优化（减小单文件 exe） =====
+# opt-level="s"：体积优先；lto + codegen-units=1：链接期优化；strip：剥离符号
+# 不用 panic="abort"：线程 panic 会直接崩进程且无错误提示
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+
+# ===== exe 属性「语言」改为简体中文 =====
+# tauri-build 生成 Windows 版本信息资源时不调用 set_language，
+# 而 tauri-winres 默认为语言中性(0)，导致 exe 属性显示「语言中性」。
+# 这里用本地 patch 覆盖默认值为 0x0804（简体中文），其余行为与上游一致。
+[patch.crates-io]
+tauri-winres = { path = "../_patch/tauri-winres" }

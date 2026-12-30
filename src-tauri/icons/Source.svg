@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" data-name="Capa 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#_未命名的渐变_8);
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: url(#_未命名的渐变_5);
+      }
+
+      .cls-3 {
+        fill: url(#_未命名的渐变_85);
+      }
+
+      .cls-4 {
+        fill: url(#_未命名的渐变_123);
+      }
+
+      .cls-5 {
+        fill: url(#_未命名的渐变_95);
+      }
+
+      .cls-6 {
+        fill: url(#_未命名的渐变_24);
+      }
+
+      .cls-16 {
+        opacity: .05;
+      }
+
+      .cls-7 {
+        fill: url(#_未命名的渐变_142);
+      }
+
+      .cls-8 {
+        fill: url(#_未命名的渐变_16);
+      }
+
+      .cls-9, .cls-15 {
+        fill: #fff;
+      }
+
+      .cls-10 {
+        fill: url(#_未命名的渐变_3);
+      }
+
+      .cls-17 {
+        opacity: .1;
+      }
+
+      .cls-11 {
+        fill: url(#_未命名的渐变_103);
+      }
+
+      .cls-12 {
+        fill: url(#_未命名的渐变_94);
+      }
+
+      .cls-13 {
+        fill: #6b7785;
+      }
+
+      .cls-14 {
+        fill: url(#_未命名的渐变_9);
+      }
+
+      .cls-15 {
+        opacity: 0;
+      }
+    </style>
+    <linearGradient id="_未命名的渐变_123" data-name="未命名的渐变 123" x1="-481.28" y1="576.27" x2="-481.28" y2="636.44" gradientTransform="translate(4295.59 5341.92) scale(8.39 -8.39)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7f8fa"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="_未命名的渐变_103" data-name="未命名的渐变 103" x1="-481.28" y1="576.27" x2="-481.28" y2="636.44" gradientTransform="translate(4295.59 5341.92) scale(8.39 -8.39)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6b7785"/>
+      <stop offset=".35" stop-color="#6b7785" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="_未命名的渐变_9" data-name="未命名的渐变 9" x1="-500.66" y1="586.98" x2="-461.9" y2="625.73" gradientTransform="translate(4295.59 5341.92) scale(8.39 -8.39)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#165dff"/>
+      <stop offset="1" stop-color="#4080ff"/>
+    </linearGradient>
+    <linearGradient id="_未命名的渐变_16" data-name="未命名的渐变 16" x1="-481.28" y1="578.95" x2="-481.28" y2="633.76" gradientTransform="translate(4295.59 5341.92) scale(8.39 -8.39)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0e42d2" stop-opacity=".5"/>
+      <stop offset=".5" stop-color="#0e42d2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="_未命名的渐变_3" data-name="未命名的渐变 3" x1="173.89" y1="177.92" x2="405.37" y2="409.41" gradientTransform="translate(0 512.72) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#95e12e"/>
+      <stop offset="1" stop-color="#e6fe7f"/>
+    </linearGradient>
+    <linearGradient id="_未命名的渐变_94" data-name="未命名的渐变 94" x1="280.97" y1="158.87" x2="280.97" y2="410.22" gradientTransform="translate(0 512.72) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6aa1ff"/>
+      <stop offset="1" stop-color="#94bfff"/>
+    </linearGradient>
+    <linearGradient id="_未命名的渐变_5" data-name="未命名的渐变 5" x1="132.28" y1="135.85" x2="378.72" y2="382.3" gradientTransform="translate(0 512.72) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#95e12e"/>
+      <stop offset="1" stop-color="#f9fcca"/>
+    </linearGradient>
+    <linearGradient id="_未命名的渐变_95" data-name="未命名的渐变 95" x1="256" y1="133.9" x2="256" y2="385.26" gradientTransform="translate(0 512.72) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#94bfff"/>
+      <stop offset="1" stop-color="#bedaff"/>
+    </linearGradient>
+    <linearGradient id="_未命名的渐变_24" data-name="未命名的渐变 24" x1="456.69" y1="-26.52" x2="219.65" y2="210.52" gradientTransform="translate(0 512.72) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e8f3ff"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="_未命名的渐变_8" data-name="未命名的渐变 8" x1="-296.08" y1="-239.21" x2="278.14" y2="335" gradientTransform="translate(0 512.72) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e6fe7f"/>
+      <stop offset=".6" stop-color="#f6ffcf"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="_未命名的渐变_142" data-name="未命名的渐变 142" x1="231.03" y1="110.22" x2="231.03" y2="360.29" gradientTransform="translate(0 512.72) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e8f3ff"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="_未命名的渐变_85" data-name="未命名的渐变 85" x1="257.28" y1="115.21" x2="257.28" y2="224.28" gradientTransform="translate(0 512.72) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#bedaff"/>
+      <stop offset="1" stop-color="#e8f3ff"/>
+    </linearGradient>
+  </defs>
+  <path class="cls-9" d="m256,0C116.54,0,3.5,113.04,3.5,252.5s113.04,252.5,252.5,252.5,252.5-113.04,252.5-252.5S395.46,0,256,0Z"/>
+  <g class="cls-16">
+    <circle class="cls-13" cx="256" cy="267" r="245"/>
+  </g>
+  <circle class="cls-4" cx="256" cy="252.5" r="252.5"/>
+  <g class="cls-16">
+    <path class="cls-11" d="m256,0C116.54,0,3.5,113.04,3.5,252.5s113.04,252.5,252.5,252.5,252.5-113.04,252.5-252.5S395.46,0,256,0Zm0,490c-130.96,0-237.5-106.54-237.5-237.5S125.04,15,256,15s237.5,106.54,237.5,237.5-106.54,237.5-237.5,237.5Z"/>
+  </g>
+  <g class="cls-17">
+    <path class="cls-13" d="m256,0C116.54,0,3.5,113.04,3.5,252.5s113.04,252.5,252.5,252.5,252.5-113.04,252.5-252.5S395.46,0,256,0Zm0,497.5c-135.31,0-245-109.69-245-245S120.69,7.5,256,7.5s245,109.69,245,245-109.69,245-245,245Z"/>
+  </g>
+  <circle class="cls-14" cx="256" cy="252.5" r="230"/>
+  <path class="cls-8" d="m256,22.5c-127.03,0-230,102.97-230,230s102.97,230,230,230,230-102.97,230-230S383.03,22.5,256,22.5Zm0,452.5c-122.88,0-222.5-99.62-222.5-222.5S133.12,30,256,30s222.5,99.62,222.5,222.5-99.62,222.5-222.5,222.5Z"/>
+  <g>
+    <path class="cls-10" d="m192.82,116.05c-1.45,74.88-1.71,149.76-.78,224.63.09,6.84,5.7,12.52,12.51,12.66,50.77,1,101.53.52,152.3-1.44,6.82-.27,12.48-5.97,12.64-12.69,1.64-73.62,1.17-147.24-1.39-220.87-.24-6.72-5.9-12.54-12.62-12.94-50.07-2.94-100.15-3.65-150.22-2.16-6.72.2-12.29,5.96-12.43,12.8h0Z"/>
+    <path class="cls-12" d="m192.82,116.05c-1.45,74.88-1.71,149.76-.78,224.63.09,6.84,5.7,12.52,12.51,12.66,50.77,1,101.53.52,152.3-1.44,6.82-.27,12.48-5.97,12.64-12.69,1.64-73.62,1.17-147.24-1.39-220.87-.24-6.72-5.9-12.54-12.62-12.94-50.07-2.94-100.15-3.65-150.22-2.16-6.72.2-12.29,5.96-12.43,12.8h0Z"/>
+    <path class="cls-2" d="m167.76,141.64c-1.64,74.34-1.64,148.68,0,223.01.15,6.79,5.79,12.53,12.56,12.79,50.45,1.85,100.91,1.85,151.36,0,6.77-.25,12.41-6,12.56-12.79,1.64-74.34,1.64-148.68,0-223.01-.15-6.79-5.79-12.53-12.56-12.79-50.45-1.85-100.91-1.85-151.36,0-6.77.25-12.41,6-12.56,12.79Z"/>
+    <path class="cls-5" d="m167.76,141.64c-1.64,74.34-1.64,148.68,0,223.01.15,6.79,5.79,12.53,12.56,12.79,50.45,1.85,100.91,1.85,151.36,0,6.77-.25,12.41-6,12.56-12.79,1.64-74.34,1.64-148.68,0-223.01-.15-6.79-5.79-12.53-12.56-12.79-50.45-1.85-100.91-1.85-151.36,0-6.77.25-12.41,6-12.56,12.79Z"/>
+    <path class="cls-6" d="m309.42,296.88c-32,32.01-63.89,64.39-94.72,95.49-5.03-36.55-10.04-73.04-14.83-109.43,36.55,4.87,73.08,9.62,109.55,13.94h0Z"/>
+    <path class="cls-1" d="m142.51,167.07c-1.64,73.62-1.17,147.24,1.39,220.87.24,6.72,5.9,12.54,12.62,12.94,10.83.63,21.65,1.17,32.48,1.59,10.08.4,19.14-3.5,25.69-10.11,6.55-6.6,10.59-15.91,10.51-26.23-.12-15.23-.21-30.46-.28-45.69-.03-6.88,5.52-12.42,12.39-12.4,15.21.06,30.42.05,45.63-.04,10.3-.06,19.67-4.33,26.46-11.13,6.8-6.8,11.03-16.13,11.06-26.38.09-34.96-.09-69.92-.52-104.88-.09-6.84-5.7-12.52-12.51-12.66-50.77-1-101.53-.52-152.3,1.44-6.82.27-12.48,5.97-12.64,12.69h0Z"/>
+    <path class="cls-7" d="m142.51,167.07c-1.64,73.62-1.17,147.24,1.39,220.87.24,6.72,5.9,12.54,12.62,12.94,10.83.63,21.65,1.17,32.48,1.59,10.08.4,19.14-3.5,25.69-10.11,6.55-6.6,10.59-15.91,10.51-26.23-.12-15.23-.21-30.46-.28-45.69-.03-6.88,5.52-12.42,12.39-12.4,15.21.06,30.42.05,45.63-.04,10.3-.06,19.67-4.33,26.46-11.13,6.8-6.8,11.03-16.13,11.06-26.38.09-34.96-.09-69.92-.52-104.88-.09-6.84-5.7-12.52-12.51-12.66-50.77-1-101.53-.52-152.3,1.44-6.82.27-12.48,5.97-12.64,12.69h0Z"/>
+    <path class="cls-3" d="m295.44,299.62c-10.33-.62-61.23-10.74-61.24-10.79-16.74-2.97-30.63,11.54-28.41,28.33-.02-.01,6.34,50.85,7.25,61.22.6,7.04-1.44,13.6-4.86,19.14,2.37-1.45,4.56-3.18,6.51-5.15,6.55-6.6,10.59-15.91,10.51-26.23-.12-15.23-.21-30.46-.28-45.69-.03-6.88,5.52-12.42,12.39-12.4,15.21.06,30.42.05,45.63-.04,10.09-.06,19.28-4.17,26.04-10.73-4.22,1.75-8.79,2.67-13.56,2.35h0Z"/>
+  </g>
+  <rect class="cls-15" width="512" height="512"/>
+</svg>
