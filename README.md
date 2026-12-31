@@ -4,7 +4,7 @@
 
 生成自签证书，为 PDF 添加数字签名并验证签名，另含压缩、旋转、文本提取与格式转换工具。
 
-[下载最新版](https://github.com/TrushotSoft/litesign/releases/latest) · [更新日志](./CHANGELOG.md) · [反馈问题](https://github.com/TrushotSoft/litesign/issues) · [全部软件](https://www.qunxiang.com.cn/products/)
+[下载最新版](https://github.com/trushotsoft/litesign/releases/latest) · [更新日志](./CHANGELOG.md) · [反馈问题](https://github.com/trushotsoft/litesign/issues) · [全部软件](https://www.qunxiang.com.cn/products/)
 
 </div>
 
@@ -16,7 +16,7 @@
 
 > `.pem` 的私钥为明文，需要密码保护时请保存为 `.pfx`；证书与私钥仅保存于所选导出位置，遗失无法找回。
 
-1. 打开[最新版发布页](https://github.com/TrushotSoft/litesign/releases/latest)，在 **Assets** 中下载以 `LiteSign-setup-` 开头的安装包，双击运行并按向导完成安装。
+1. 打开[最新版发布页](https://github.com/trushotsoft/litesign/releases/latest)，在 **Assets** 中下载以 `LiteSign-setup-` 开头的安装包，双击运行并按向导完成安装。
 2. 启动轻签，点「生成签名证书」，填写证书名称（CN）与组织（O），选择有效期（1、2、3、5 或 10 年）、保存格式（`.pem` 或 `.pfx`）与保存位置；使用 `.pfx` 时设置证书密码，点「开始生成」。
 3. 点「PDF 签名」，选择待签名 PDF 与签名证书（`.pfx` 需输入证书密码），确认输出方式后点「开始 PDF 数字签名」。
 4. 点「验证签名」，选择待验证 PDF 后点「开始验证签名」，核对签名结果与证书信息。
@@ -58,7 +58,7 @@
 
 ## 反馈
 
-请在 [Issues](https://github.com/TrushotSoft/litesign/issues) 中注明软件版本、系统版本、操作步骤与报错原文。截图请遮盖客户资料、证书信息与私钥。
+请在 [Issues](https://github.com/trushotsoft/litesign/issues) 中注明软件版本、系统版本、操作步骤与报错原文。截图请遮盖客户资料、证书信息与私钥。
 
 ## 许可
 
